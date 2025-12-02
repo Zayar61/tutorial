@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1></h1>
+    <h2></h2>
+    <h3></h3>
+    <p>
+        Aerkfjfj jfkfjfofkdfk fdfkldkff[       p skfpf[fo] [erefkld;ffkfk fl;kgfjg]]fgfkflk
+        <em>This is itellic</em>Zayar Win kddfjdfhkjfkff.f!0 <strong>Captian in TTA</strong>zxcxcxcxcxvd
+    </p>
+    <script>
+        const p = document.querySelector("p")
+        console.log(p)
+        console.log(p.textContent)
+        console.log(p.innerText)
+        console.log(p.innerHTML)
+        const h1 = document.querySelector("h1")
+        console.log(h1)
+        h1.textContent = "Hello"
+        const h2 = document.querySelector("h2")
+        console.log(h2)
+        h2.innerText = "JavaScript"
+        const h3 = document.querySelector("h3")
+        console.log(h3)
+        h3.innerHTML = "<em>How are you?</em>"
+
+    </script>
+</body>
+</html>

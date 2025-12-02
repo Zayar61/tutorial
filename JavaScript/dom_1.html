@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - Document Object Model</title>
+</head>
+<body>
+    <h1 id = "title">Defence Services Academy</h1>
+    <h1>Mililitary Academy</h1>
+    <h1 class="main">Army,Navy,AirForce</h1>
+    <h2 class="main">Computer Technology</h2>
+    <h2 class="main">Computer Sceince</h2>
+    <div class="para"><span class="word">Zayar Win is a cadaet.</span></div>
+</body>
+<script>
+    console.log(document.getElementsByTagName('h1'))
+    console.log(document.getElementById('title'))
+    console.log(document.getElementsByClassName("main"))
+    console.log(document.querySelector('h1'))
+    console.log(document.querySelectorAll('h1'))
+    console.log(document.querySelector('h1.main'))
+    console.log(document.querySelector('h2.main'))
+    console.log(document.querySelectorAll('h2.main'))
+    console.log(document.querySelector("h1#title"))
+    console.log(document.querySelector(".para>.word"))
+
+
+
+</script>
+</html>

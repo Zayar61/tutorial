@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM- - traversing element</title>
+</head>
+<body>
+    <div id="main"></div>
+    <h1>Zayar Win</h1>
+    <p>This is my name</p>
+    <ul>
+        <li>list 1</li>
+        <li>list 2</li>
+        <li>list 3</li>
+        <li>list 4</li>
+        <li>list 5</li>
+    </ul>
+    <script>
+        const p = document.querySelector("p")
+        console.log(p)
+        console.log(p.parentNode)
+        console.log(p.previousElementSibling)
+        console.log(p.nextElementSibling)
+
+        const ul = document.querySelector("ul")
+        console.log(ul)
+        console.log(ul.children)
+        console.log(ul.firstElementChild)
+        ul.firstElementChild.style.color = "red"
+        console.log(ul.firstChild)
+        console.log(ul.lastElementChild)
+        ul.lastElementChild.style.color = "blue"
+        console.log(ul.children[2])
+    </script>
+</body>
+</html>

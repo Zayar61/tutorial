@@ -1,0 +1,5 @@
+console.log("hello")
+console.log('i am js')
+console.log('true')
+console.log("It's 3 o'clock")
+console.log('I am 6\'1"')

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container {
+            width: 70vw;
+            margin-right: auto;
+            margin-left: auto;
+            
+        }
+        .main_img {
+            width: 100%;
+            height: 30rem;
+            border: 5px solid gray;
+            border-radius: 1rem;
+        }
+        .main_img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .img {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 5px solid gray;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 1rem;
+            
+        }
+        .img img {
+            width: 18%;
+            height: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main_img">
+            <img src="img/pic1.webp" alt="">
+        </div>
+        <div class="img">
+        <img src="img/pic1.webp" alt="">
+        <img src="img/pic2.webp" alt="">
+        <img src="img/pic3.webp" alt="">
+        <img src="img/pic4.webp" alt="">
+        <img src="img/pic5.webp" alt="">
+        </div>
+    </div>
+    <script>
+        //img click
+        //img.src => main_img.img.src
+        const img = document.querySelectorAll(".img img");
+        const main = document.querySelector(".main_img img");
+
+         img.forEach(function(i){
+            i.addEventListener("click", function(){
+                main.setAttribute('src', i.getAttribute('src'));
+            })
+         })
+    </script>
+</body>
+</html>

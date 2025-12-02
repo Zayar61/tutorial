@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - Event</title>
+</head>
+<body>
+    <button id="btn1" onclick="hello()">BUTTON 1</button>
+    <button id="btn2">BUTTON 2</button>
+    <button id="btn3">BUTTON 3</button>
+
+    <script>
+        function hello(){
+            console.log("hello, btn1 is clicked")
+        }
+
+        const btn2 = document.querySelector("#btn2")
+        btn2.addEventListener('click', function(){
+            console.log("btn2 is clicked")
+        })
+
+        const btn3 = document.querySelector('#btn3');
+        console.log(btn3);
+        btn3.onclick = function(){
+            console.log('btn 3 is clicked');
+        }
+    </script>
+</body>
+</html>
